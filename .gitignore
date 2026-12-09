@@ -1,0 +1,11 @@
+node_modules
+.next
+.data
+.env*
+!.env.example
+*.log
+storage
+public/uploads
+next-env.d.ts
+tsconfig.tsbuildinfo
+entregas/

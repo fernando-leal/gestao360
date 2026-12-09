@@ -1,0 +1,2 @@
+# O atualizador compara os hashes das migrações já distribuídas.
+/src/db/migrations/*.sql text eol=lf
